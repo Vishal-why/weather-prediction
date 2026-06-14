@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Vibes 🌤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌤️ Weather Vibes</h1>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="weather-card">
+        <div class="weather-icon" id="icon">☀️</div>
+        <h2 id="city">London</h2>
+        <h1 id="temp">--°C</h1>
+        <p id="condition">Loading...</p>
+
+        <div class="info">
+            <div>
+                <span>💧 Humidity</span>
+                <h3 id="humidity">--%</h3>
+            </div>
+
+            <div>
+                <span>🌬 Wind</span>
+                <h3 id="wind">-- km/h</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
