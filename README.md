@@ -3,7 +3,7 @@
 A simple static weather app UI that fetches current weather data from **WeatherAPI**.
 
 ## Files
-- `vishal.html` (entry page)
+- `index.html` (entry page)
 - `style.css` (UI styling)
 - `script.js` (API call + DOM updates)
 
@@ -15,7 +15,7 @@ A simple static weather app UI that fetches current weather data from **WeatherA
 
 ## Setup
 ### Open locally
-1. Simply open `vishal.html` in your browser.
+1. Simply open `index.html` in your browser.
 2. Enter a city name and click **Search**.
 
 ### Important: WeatherAPI key
